@@ -14,6 +14,7 @@ You can request an API key by visiting the [Giga Maps API Dashboard](https://map
 Yes. Each API has its own API key. You must request a key for every API you plan to use.  
 - **Public APIs**: Keys are approved automatically.  
 - **Private APIs**: You will be asked to provide more details. The Giga team reviews requests manually (1–2 business days).  
+- **Giga Meter APIs** (Countries, Schools, Measurements): Public. You are asked how you will use the data, and the key arrives within 2 business days.  
 
 ---
 
